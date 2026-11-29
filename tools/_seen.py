@@ -14,7 +14,7 @@ by_lower = {k.lower(): k for k in repos}
 
 SPAM = ("dictat", "dictatorship", "cirosantilli", "scaling-octo-guide", "this-analysis-terminated",
         "setup-guide", "win-guide", "workflow-guide", "shotcut-download", "pro-license",
-        "kling-desktop", "davinci-resolve-studio", "video-suite-ko", "ltx-video-desktop-suite", "windows-video-downloader-gui", "windows-image-viewer", "ffmpeg-video-audio-converter", "catherineramirez19706", "umbradev315", "nocta1554", "quill400", "agnes-video-generator")  # 11-22: paid-Kling installer impersonation wave
+        "crack", "opusclip-business", "grabyo-studio", "windows-modern-media-player", "leaf7684", "kling-desktop", "davinci-resolve-studio", "video-suite-ko", "ltx-video-desktop-suite", "windows-video-downloader-gui", "windows-image-viewer", "ffmpeg-video-audio-converter", "catherineramirez19706", "umbradev315", "nocta1554", "quill400", "agnes-video-generator")  # 11-22: paid-Kling installer impersonation wave
 new_names = []
 raw_files = [Path(a) for a in sys.argv[1:]] if len(sys.argv) > 1 else [D / f"{today}-github.json"]
 for raw_file in raw_files:
@@ -37,6 +37,17 @@ for raw_file in raw_files:
 
 # web-verified repos found outside the API sweep (add manually when needed)
 EXTRA = {
+    # 2026-11-29 curated-index (ZanePoe projects.md) ledger gaps, API-verified today; stars @ verify time
+    "soimort/you-get": 56852,   # 56,852* MIT (API NOASSERTION; raw LICENSE.txt = MIT) created 2012 pushed 11-15, Python: *** the acquisition-stage gap *** - CLI downloader for YouTube/Bilibili/Youku/Niconico + 80 more sites, `you-get -o dir URL`, `--info`, `--stream`, `--playlist`; 6 weeks of sweeps never surfaced it because no query names "downloader" (yt-dlp 210k* was the same gap, closed 11-24)
+    "iawia002/lux": 31861,      # 31,861* MIT (Go) created 01-2018 pushed 2026-03-29 (~8 months dormant): single-binary multi-site downloader (YouTube/Bilibili/Youku/Twitter/Instagram...), `lux -o dir URL`; release exes for win64; dormant -> use you-get/VidBee when sites change
+    "streamlink/streamlink": 12011,  # 12,011* BSD-2-Clause, Python, pushed 11-28: live-stream -> local file/player CLI (`streamlink URL best -o out.ts`), Twitch/Kick/YouTube-Live/DASH/HLS; the missing acquisition half of the live-clipping lane (PeakCut/neonclipping clip what streamlink can record); `uvx --from streamlink streamlink --version` is the smoke test
+    "nexmoe/VidBee": 11231,     # 11,231* MIT, TypeScript/Electron, created 2025-01 pushed 11-26: desktop media library - downloads from 1000+ sites or imports local files, ON-DEVICE transcripts with speaker labels + timestamped playback, then summarize/translate/ask via the AI provider of your choice; RSS subscriptions + download queues; the acquisition+research front-end for faceless work
+    "drawcall/Proton": 2585,    # 2,585* MIT, JavaScript, pushed 2026-03: particle engine for web (emitters, behaviours, renderers incl. canvas/WebGL) - procedural VFX overlays (sparks/dust/snow/confetti) that can be captured to alpha frames for compositing
+    "lume/lume": 1625,          # 1,625* MIT, TypeScript, pushed 09-08: LUME Element - HTML-3D/CSS3D web components (`<lume-scene>`, `<lume-box>`, `<lume-instanced-mesh>`) with a declarative scene graph; the 3D-web layer that needs no three.js boilerplate
+    "jeremyckahn/shifty": 1658, # 1,658* MIT, TypeScript, pushed 11-14: tweening engine (keyframe + easing interpolation) for web animation; the deterministic timeline maths under social/brand motion
+    "franciscop/ola": 1943,     # 1,943* MIT, JavaScript, pushed 10-24: smooth requestAnimationFrame animation loop + interpolation (the tiny core behind p5/canvas demos); zero-dep
+    "Tencent-Hunyuan/HunyuanVideo-I2V": 1858,  # 1,858* Tencent Hunyuan Community Licence (API NOASSERTION), Python, pushed 2026-04 (dormant ~7 months): HunyuanVideo image-to-video; the I2V sibling of the ledgered HunyuanVideo (11-24); greedy VRAM, 16 GB class only with offload -> reference, not adopt
+
     # 2026-11-28 trending-lane find (API-verified today; stars @ verify time)
     "HKUDS/CLI-Anything": 67279,  # 67,279* Apache-2.0 created 2026-03-08 pushed 11-20: *** 67k-star ledger gap *** (no query names "agent-native CLI") - generates/marshals CLI harnesses that make GUI+CLI software agent-drivable, plus preview / live-preview / trajectory loops; CLI-Hub registry. MEASURED ON BOX 11-28: PyPI cli-anything-hub 0.4.1 (MIT, py>=3.10, 8 releases) -> `uvx --from cli-anything-hub cli-hub --help` 7 pkgs/1.7 s exit 0; `cli-hub list` = 103 CLIs (79 harness + 24 public) in 35 categories; `cli-hub search video` -> kdenlive (render via melt), shotcut, openscreen, videocaptioner, palmier, generate-veo-video; `cli-hub info blender` -> harness `cli-anything-blender` (needs blender>=4.2), `info kdenlive` -> needs melt. *** CAVEAT: a harness is a wrapper, not the engine - kdenlive needs melt, blender needs Blender; neither app is on this box ***
     # 2026-11-27 curated-index / web-lane finds (API-verified today; stars @ verify time)

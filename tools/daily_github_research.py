@@ -242,8 +242,24 @@ TOPIC_QUERIES = [
     #   topic:captions  = the caption/subtitle RENDERER category (only SubtitleEdit +
     #     captions.js in the ledger; karaoke/word-level tools are invisible to phrase probes)
     #   topic:thumbnail = the social-thumbnail generator category (Canva-replacement lane)
-    ("captions-topic", "topic:captions"),
-    ("thumbnail-topic", "topic:thumbnail"),
+    # 11-29 rotation (per 11-28 plan): thumbnail-topic PARKED (iOS name collision,
+    # 0 usable in 11 new). captions-topic kept one final run (page 2 unread).
+    # Two unprobed category forms in, both direct mandate lanes:
+    #   topic:ffmpeg = the automation substrate (ffmpeg-python/pyav/ffmpeg.wasm/nvenc
+    #     wrappers were never probed as a CATEGORY, only as phrase matches)
+    #   topic:tts = the voice half of every faceless pipeline (`voice cloning` was
+    #     retired as a phrase 10-31; the topic form never ran)
+    # 11-30 rotation (per 11-29 plan): captions-topic + ffmpeg-topic PARKED (both 0 new on
+    # their 2nd look; the ffmpeg head is players, not automation). tts-topic kept one more
+    # run because only the top-12 was mined (5 gaps) and page 2 was never read.
+    # Two unprobed web-craft TOPIC forms in:
+    #   topic:css-animation = the HTML/CSS motion layer (animate.css/anime.js/GSAP class) -
+    #     the overlay vocabulary for code-rendered social/brand assets
+    #   topic:creative-coding = p5.js/hydra/ccapture canvas-recorder lane (generative
+    #     visuals for social assets; never probed, and the profile already ships p5js)
+    ("tts-topic", "topic:tts"),
+    ("css-animation-topic", "topic:css-animation"),
+    ("creative-coding-topic", "topic:creative-coding"),
     # NEW `medical-imaging`: the segmentation sweep surfaced a whole clinical tier
     # (TotalSegmentator 3.2k*, MedSAM 4.4k*, 3D Slicer 2.7k*, ITK 1.7k*) that no query
     # names - and the user builds clinical/biomechanics apps, so this is a standing lane.
@@ -261,7 +277,7 @@ FRESH_QUERIES = [
     # 11-25: explainer-video parked (0 new on 2nd run) -> a plain "new + already
     # moving" window: repos created in the last month that already cleared 30 stars.
     # Catches the agent-video wave early without needing the right vocabulary.
-    ("fresh-month-movers", 'video created:>2026-10-25 stars:>30'),
+    ("fresh-month-movers", 'video created:>2026-10-29 stars:>30'),
     ("manim-ecology", 'manim stars:>50 pushed:>2026-09-01'),
 ]
 
