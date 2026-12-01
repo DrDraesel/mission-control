@@ -37,6 +37,9 @@ for raw_file in raw_files:
 
 # web-verified repos found outside the API sweep (add manually when needed)
 EXTRA = {
+    # 2026-12-01 web/curated-lane finds (API-verified today; stars @ verify time)
+    "OneMoh/html-explainer": 331,       # 331* MIT created 09-21 pushed 11-16: agent skill - a topic -> narrated explainer video whose SCENES are HTML/CSS/GSAP written by the agent, rendered frame-exactly to H.264 (no screen recording, no video-gen model). edge-tts VO + word-level captions + progress bar + cover; Python 3.9+/Node 18+; render measured by author at 16.4 fps @1080p30 (3,600 frames ~3.7 min); 23 styles; 4K60 + 180-degree shutter motion blur; zero API keys on the core path
+    "AbubakrChan/product-launch-motion": 562,  # 562* MIT created 07-27 pushed 10-21: Claude Code skill v2 - paste a website URL -> 60 fps launch film (plain HTML + closed-form springs + Playwright subframes + ffmpeg motion blur, music-first timing); no After Effects, no AI video model; v1 archived in legacy/
     # 2026-11-30 web/curated-lane finds (API-verified today; stars @ verify time)
     "jtydhr88/ComfyReel": 129,          # 129* MIT created 10-18 pushed 11-30: infinite-canvas film/video workbench INSIDE ComfyUI (script/characters/shots/clips/music/voice nodes, 3D Director, multi-track smart edit, export MP4/Premiere/CapCut, agent+MCP naming Hermes). Blocked: local ComfyUI 21 versions behind + MiniMax H3 video = US-excluded territory licence
     "lixiaoxiao9888-create/manju-laoli-skill": 3475,  # 3,475* MIT created 08-15 pushed 11-26, 433 forks: Chinese AIGC short-drama/comic-drama prompt+rule suite V8.2.0-SLIM - 1 controller + 10 sub-skills, 53 rulebooks, C1~C41 machine checks, asset-first character/scene lock ledgers, 7-part Seedance 2.5/2.0 feed prompts. Delivers prompts + wiring, NOT images; generation is paid Seedance -> craft reference only

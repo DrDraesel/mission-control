@@ -257,9 +257,18 @@ TOPIC_QUERIES = [
     #     the overlay vocabulary for code-rendered social/brand assets
     #   topic:creative-coding = p5.js/hydra/ccapture canvas-recorder lane (generative
     #     visuals for social assets; never probed, and the profile already ships p5js)
-    ("tts-topic", "topic:tts"),
-    ("css-animation-topic", "topic:css-animation"),
-    ("creative-coding-topic", "topic:creative-coding"),
+    # 12-01 rotation (per 11-30 plan): `tts-topic` (0 new 2nd run), `css-animation-topic`
+    # (9/11 micro), `creative-coding-topic` (68k* mined in one run) all PARKED.
+    # Three unprobed direct-mandate TOPIC forms in:
+    #   topic:whiteboard-animation = the faceless explainer/doodle lane (51 repos;
+    #     head srt-whiteboard-animation 5,954*, cs-board 817*, whiteboard-ai-tutor 587*)
+    #   topic:data-visualization = chart-race/pyramid generators for faceless data videos
+    #     (75,414 repos; d3/d3 114,064* = a famous gap never ledgered)
+    #   topic:instagram-reels = the reels-generator category (731 repos; MoneyPrinterTurbo
+    #     ledgered, tail = short-video-maker/claude-video-effects/yt-short-clipper)
+    ("whiteboard-animation-topic", "topic:whiteboard-animation"),
+    ("data-visualization-topic", "topic:data-visualization"),
+    ("instagram-reels-topic", "topic:instagram-reels"),
     # NEW `medical-imaging`: the segmentation sweep surfaced a whole clinical tier
     # (TotalSegmentator 3.2k*, MedSAM 4.4k*, 3D Slicer 2.7k*, ITK 1.7k*) that no query
     # names - and the user builds clinical/biomechanics apps, so this is a standing lane.

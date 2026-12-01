@@ -11,37 +11,45 @@ today = date.today().isoformat()
 HEADERS = {"User-Agent": "mission-control-research/1.0", "Accept": "application/vnd.github+json"}
 
 REPOS = [
-    # --- 11-28 sweep-new: topic:captions debut (the day's productive lane) ---
-    "jdepoix/youtube-transcript-api",
-    "smacke/ffsubsync",
-    "1c7/Translate-Subtitle-File",
-    "rockbenben/subtitle-translator",
-    "BMSVieira/moovie.js",
-    "amietn/vcsi",
-    "cshum/imagorvideo",
-    "krzemienski/awesome-video",
-    # --- 11-28 sweep-new: suspected impersonation / utility-spam wave (verify before judging) ---
-    "CatherineRamirez19706/ltx-video-desktop-suite",
-    "umbradev315/ffmpeg-video-audio-converter",
-    "nocta1554/windows-video-downloader-gui",
-    "Quill400/windows-image-viewer",
-    "oil-oil/oil-cover",
-    "j-reach/agnes-video-generator",
-    # --- 11-28 verified-on-box + web/trending lane ---
-    "academa-labs/manimgx",
-    "HKUDS/CLI-Anything",
-    "iart-ai/motion-skills",
-    # --- 11-28 momentum refresh ---
+    # --- 12-01 topic:whiteboard-animation debut (the day's productive lane) ---
+    "geeklee/srt-whiteboard-animation",
+    "ChenShuo2004/cs-board",
+    "letuandat131/whiteboard-animation-vi",
+    "molly554/whiteboard-ai-tutor",
+    "haiderfarooq3/khan-explainer",
+    "JamesDimachkie/make-the-film",
+    "eynalliomer/vidbucks",
+    "Rsverma/OpenDoodler",
+    "SpeedPainterOrg/explainer-video",
+    "ToBeWin/HandDraw-Skill",
+    "nutllwhy/whiteboard-book-video-skill",
+    "makesynt/seqvio",
+    # --- 12-01 web lane (agent skills, on-mandate) ---
+    "OneMoh/html-explainer",
+    "AbubakrChan/product-launch-motion",
+    # --- 12-01 topic:instagram-reels debut ---
+    "Vibha-Ramprakash/claude-video-effects",
+    "jipraks/yt-short-clipper",
+    "gyoridavid/short-video-maker",
+    "mutonby/shortcast",
+    "hoaianle/Instagram-Downloader",
+    # --- 12-01 topic:data-visualization debut (famous gaps, chart pipeline) ---
+    "d3/d3",
+    "apache/echarts",
+    # --- 12-01 stragglers ---
+    "Xiangyu-CAS/ReaCut",
+    # --- momentum refresh ---
     "heygen-com/hyperframes",
     "OpenMontageInc/OpenMontage",
+    "nexu-io/openmotion",
     "zhouxiaoka/autoclip",
     "jub0t/Concat",
-    "Vincentwei1021/video-shotcraft",
-    "nexu-io/openmotion",
     "KyaniteLabs/kinocut",
-    "Remocn/remocn",
-    "iamajmeena/neonclipping",
     "academa-labs/manimgx",
+    "digitalsamba/agent-video-toolkit",
+    "ACE-Music/ACE-Step-1.5",
+    "Vincentwei1021/video-shotcraft",
+    "iamajmeena/neonclipping",
 ]
 
 meta = {}
