@@ -11,33 +11,25 @@ today = date.today().isoformat()
 HEADERS = {"User-Agent": "mission-control-research/1.0", "Accept": "application/vnd.github+json"}
 
 REPOS = [
-    # --- 12-01 topic:whiteboard-animation debut (the day's productive lane) ---
-    "geeklee/srt-whiteboard-animation",
-    "ChenShuo2004/cs-board",
-    "letuandat131/whiteboard-animation-vi",
-    "molly554/whiteboard-ai-tutor",
-    "haiderfarooq3/khan-explainer",
-    "JamesDimachkie/make-the-film",
-    "eynalliomer/vidbucks",
-    "Rsverma/OpenDoodler",
-    "SpeedPainterOrg/explainer-video",
-    "ToBeWin/HandDraw-Skill",
-    "nutllwhy/whiteboard-book-video-skill",
-    "makesynt/seqvio",
-    # --- 12-01 web lane (agent skills, on-mandate) ---
-    "OneMoh/html-explainer",
-    "AbubakrChan/product-launch-motion",
-    # --- 12-01 topic:instagram-reels debut ---
-    "Vibha-Ramprakash/claude-video-effects",
-    "jipraks/yt-short-clipper",
-    "gyoridavid/short-video-maker",
-    "mutonby/shortcast",
-    "hoaianle/Instagram-Downloader",
-    # --- 12-01 topic:data-visualization debut (famous gaps, chart pipeline) ---
-    "d3/d3",
-    "apache/echarts",
-    # --- 12-01 stragglers ---
-    "Xiangyu-CAS/ReaCut",
+    # --- 12-02 topic:image-to-video debut (famous gaps) ---
+    "Tencent-Hunyuan/HunyuanVideo-1.5",
+    "Robbyant/lingbot-world",
+    "Robbyant/lingbot-world-v2",
+    "Lightricks/ComfyUI-LTXVideo",
+    "Doubiiu/DynamiCrafter",
+    # --- 12-02 fresh-month-movers ---
+    "nihui/h3-ncnn-vulkan",
+    "Forward-Future/scarlet",
+    "Leonxlnx/cook",
+    # --- 12-02 topic:og-image debut ---
+    "microlinkhq/cards",
+    "posts-design/mcp",
+    "svycal/og-image",
+    "ogify/ogify",
+    # --- video-gen route context ---
+    "deepbeepmeep/WanGP",
+    "Lightricks/LTX-Video",
+    "Lightricks/LTX-2",
     # --- momentum refresh ---
     "heygen-com/hyperframes",
     "OpenMontageInc/OpenMontage",

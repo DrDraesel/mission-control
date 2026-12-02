@@ -267,8 +267,17 @@ TOPIC_QUERIES = [
     #   topic:instagram-reels = the reels-generator category (731 repos; MoneyPrinterTurbo
     #     ledgered, tail = short-video-maker/claude-video-effects/yt-short-clipper)
     ("whiteboard-animation-topic", "topic:whiteboard-animation"),
-    ("data-visualization-topic", "topic:data-visualization"),
-    ("instagram-reels-topic", "topic:instagram-reels"),
+    # 12-02 rotation (per 12-01 plan): data-visualization-topic (d3+echarts paid, rest BI)
+    # and instagram-reels-topic (5 new / 2 usable, both niche) PARKED after their debuts;
+    # whiteboard-animation kept one final run (only top-12 was read on 12-01).
+    # Two unprobed TOPIC forms in, both ledger-checked first — satori/resvg/svgo/aframe/
+    # model-viewer/pmndrs are ALL absent from the ledger (famous-gap signal):
+    #   topic:og-image = programmatic social-card/story image generation (vercel/og,
+    #     satori, nuxt-og-image class) — the Canva-replacement lane for social ASSETS
+    #   topic:image-to-video = the image conditioning half of local video gen
+    #     (Wan/LTX/Hunyuan wrappers; phrase probes only ever caught the models)
+    ("og-image-topic", "topic:og-image"),
+    ("image-to-video-topic", "topic:image-to-video"),
     # NEW `medical-imaging`: the segmentation sweep surfaced a whole clinical tier
     # (TotalSegmentator 3.2k*, MedSAM 4.4k*, 3D Slicer 2.7k*, ITK 1.7k*) that no query
     # names - and the user builds clinical/biomechanics apps, so this is a standing lane.

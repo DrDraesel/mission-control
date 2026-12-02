@@ -37,6 +37,10 @@ for raw_file in raw_files:
 
 # web-verified repos found outside the API sweep (add manually when needed)
 EXTRA = {
+    # 2026-12-02 sweep-adjacent gaps (API-verified today; stars @ verify time). The four
+    # image-to-video finds are in the raw sweep file; these two were only visible by hand.
+    "Lightricks/LTX-2": 10482,   # 10,482* code Apache-2.0, models LTX-2.5/LTX-2.3 under the LTX-2.x Community Licence; created 2026-01-03 pushed 11-24. *** the main LTX-2 repo, never ledgered - only LTX-Video and LTX-Desktop were ***. CLI is 16GB-aware: --quantization fp8-cast --offload {cpu,disk}; natten backend is Linux-only and SKIPPED automatically on Windows (falls back to Triton/eager). Its ComfyUI nodes (Lightricks/ComfyUI-LTXVideo 4,302*) demand 32GB+ VRAM.
+    "Robbyant/lingbot-world-v2": 1949,  # 1,949* API NOASSERTION (LingBot-World-Infinity) created 2026-07-08 pushed 2026-09-10: the MAINTAINED successor of lingbot-world (4,599* Apache, 01-28..07-09) which says "no longer actively maintained". Open world model from video generation: minute-level horizon, <1s latency at 16 fps interactive. No 16GB claim issued.
     # 2026-12-01 web/curated-lane finds (API-verified today; stars @ verify time)
     "OneMoh/html-explainer": 331,       # 331* MIT created 09-21 pushed 11-16: agent skill - a topic -> narrated explainer video whose SCENES are HTML/CSS/GSAP written by the agent, rendered frame-exactly to H.264 (no screen recording, no video-gen model). edge-tts VO + word-level captions + progress bar + cover; Python 3.9+/Node 18+; render measured by author at 16.4 fps @1080p30 (3,600 frames ~3.7 min); 23 styles; 4K60 + 180-degree shutter motion blur; zero API keys on the core path
     "AbubakrChan/product-launch-motion": 562,  # 562* MIT created 07-27 pushed 10-21: Claude Code skill v2 - paste a website URL -> 60 fps launch film (plain HTML + closed-form springs + Playwright subframes + ffmpeg motion blur, music-first timing); no After Effects, no AI video model; v1 archived in legacy/
