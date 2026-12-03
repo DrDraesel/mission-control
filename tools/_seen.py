@@ -37,6 +37,8 @@ for raw_file in raw_files:
 
 # web-verified repos found outside the API sweep (add manually when needed)
 EXTRA = {
+    # 2026-12-03 trendshift/web-lane find (API-verified today; stars @ verify time)
+    "wrong-nebula/forma": 3204,   # 3,204* GPL-3.0-or-later, Rust, created 2026-12-02 pushed 12-03, 252 forks; trendshift #1 (194 today). *** MEASURED ON BOX 12-03 *** 0.8 MB WASM / 1.7 MB native: pure-Rust headless 3D polyhedral modeling engine for agents (CLI + MCP + npm). `npx -y forma-3d eval --strict --out flange.glb --render flange.png --draw flange.svg` -> reported 23.87 ms (1.05 s wall incl. npx), V=330 F=676 WT=ok NM=0; valid glTF 2.0 (74,100 B) + 4-view PNG + dimensioned SVG. text3d("JAS") 12.09 ms -> 134,176 B GLB but the built-in font is a SEGMENT/block face (no font-file arg: `font=` rejected with the valid field list). Strict mode exit 1 on `chamfer()` -> "unknown pipeline op". npm forma-3d 0.4.2, created 12-02, 4 versions in 24h = pre-1.0 churn; not a character/scene 3D tool - it is product/mechanical parts (box/cyl/loft/thread/bevel/shell/boolean) with STEP/3MF/OBJ/STL/GLB export.
     # 2026-12-02 sweep-adjacent gaps (API-verified today; stars @ verify time). The four
     # image-to-video finds are in the raw sweep file; these two were only visible by hand.
     "Lightricks/LTX-2": 10482,   # 10,482* code Apache-2.0, models LTX-2.5/LTX-2.3 under the LTX-2.x Community Licence; created 2026-01-03 pushed 11-24. *** the main LTX-2 repo, never ledgered - only LTX-Video and LTX-Desktop were ***. CLI is 16GB-aware: --quantization fp8-cast --offload {cpu,disk}; natten backend is Linux-only and SKIPPED automatically on Windows (falls back to Triton/eager). Its ComfyUI nodes (Lightricks/ComfyUI-LTXVideo 4,302*) demand 32GB+ VRAM.

@@ -270,14 +270,17 @@ TOPIC_QUERIES = [
     # 12-02 rotation (per 12-01 plan): data-visualization-topic (d3+echarts paid, rest BI)
     # and instagram-reels-topic (5 new / 2 usable, both niche) PARKED after their debuts;
     # whiteboard-animation kept one final run (only top-12 was read on 12-01).
-    # Two unprobed TOPIC forms in, both ledger-checked first — satori/resvg/svgo/aframe/
-    # model-viewer/pmndrs are ALL absent from the ledger (famous-gap signal):
-    #   topic:og-image = programmatic social-card/story image generation (vercel/og,
-    #     satori, nuxt-og-image class) — the Canva-replacement lane for social ASSETS
-    #   topic:image-to-video = the image conditioning half of local video gen
-    #     (Wan/LTX/Hunyuan wrappers; phrase probes only ever caught the models)
-    ("og-image-topic", "topic:og-image"),
-    ("image-to-video-topic", "topic:image-to-video"),
+    # 12-03 rotation (per 12-02 plan): og-image-topic (head ledgered, tail = blog boilerplate),
+    # image-to-video-topic (4 famous gaps mined in one run) and whiteboard-animation-topic
+    # (0 new on 2nd run) all PARKED. Two TOPIC forms measured TODAY with the search API:
+    #   topic:svg-animation = 629 repos; head is off-mandate (desktop pet 6.9k*) but the
+    #     real tail is a logo/SVG motion cluster never probed: pixel2motion 2,754* MIT,
+    #     bloub 2,039* MIT, line-art-animation 1,510* MIT (created 11-10)
+    #   topic:youtube-automation = 302 repos; Concat already ledgered but the tail holds
+    #     stickman-video-director 9,697* MIT, youtube-automation-agent 5,490* MIT,
+    #     claude-youtube-editor 399* MIT — the faceless-channel lane, never probed as a topic
+    ("svg-animation-topic", "topic:svg-animation"),
+    ("youtube-automation-topic", "topic:youtube-automation"),
     # NEW `medical-imaging`: the segmentation sweep surfaced a whole clinical tier
     # (TotalSegmentator 3.2k*, MedSAM 4.4k*, 3D Slicer 2.7k*, ITK 1.7k*) that no query
     # names - and the user builds clinical/biomechanics apps, so this is a standing lane.
