@@ -279,8 +279,15 @@ TOPIC_QUERIES = [
     #   topic:youtube-automation = 302 repos; Concat already ledgered but the tail holds
     #     stickman-video-director 9,697* MIT, youtube-automation-agent 5,490* MIT,
     #     claude-youtube-editor 399* MIT — the faceless-channel lane, never probed as a topic
-    ("svg-animation-topic", "topic:svg-animation"),
-    ("youtube-automation-topic", "topic:youtube-automation"),
+    # 12-04 rotation (per 12-03 plan): svg-animation-topic (11 new, mined) and
+    # youtube-automation-topic (4 new, mined) PARKED. Two measured TOPIC forms in:
+    #   topic:video-production = 857 repos; head OpenMontage/lemo/shotcraft/OpenShot, then
+    #     GuanYixuan/pyJianYingDraft 5,147* Apache = Python CapCut/JianYing draft generation,
+    #     ABSENT from the ledger — the missing CapCut-draft automation half.
+    #   topic:shorts = 981 repos; openshorts 10.2k*, neonclipping 3.2k*, video-autopilot-kit
+    #     2.4k* — mid-curve entries never read (head mined, middle not).
+    ("video-production-topic", "topic:video-production"),
+    ("shorts-topic", "topic:shorts"),
     # NEW `medical-imaging`: the segmentation sweep surfaced a whole clinical tier
     # (TotalSegmentator 3.2k*, MedSAM 4.4k*, 3D Slicer 2.7k*, ITK 1.7k*) that no query
     # names - and the user builds clinical/biomechanics apps, so this is a standing lane.
