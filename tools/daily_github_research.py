@@ -286,8 +286,15 @@ TOPIC_QUERIES = [
     #     ABSENT from the ledger — the missing CapCut-draft automation half.
     #   topic:shorts = 981 repos; openshorts 10.2k*, neonclipping 3.2k*, video-autopilot-kit
     #     2.4k* — mid-curve entries never read (head mined, middle not).
-    ("video-production-topic", "topic:video-production"),
-    ("shorts-topic", "topic:shorts"),
+    # 12-05 rotation (per 12-04 plan): video-production-topic (4 new, all mined) and
+    # shorts-topic (3 new, two dormant/collision) PARKED. Two measured TOPIC forms in:
+    #   topic:subtitle = 1,155 repos; head VideoCaptioner 16,707* ABSENT from the ledger,
+    #     youtube-transcript-api 8,678*, ffsubsync 7,983* + SmartSub 6,260* ledgered —
+    #     the caption tier is still the thinnest part of the pipeline.
+    #   topic:social-media-management = 178 repos; head Easel 5,114* ABSENT,
+    #     brightbean-studio 2,703* + trypost 1,617* ledgered — the social-asset/scheduling lane.
+    ("subtitle-topic", "topic:subtitle"),
+    ("social-media-management-topic", "topic:social-media-management"),
     # NEW `medical-imaging`: the segmentation sweep surfaced a whole clinical tier
     # (TotalSegmentator 3.2k*, MedSAM 4.4k*, 3D Slicer 2.7k*, ITK 1.7k*) that no query
     # names - and the user builds clinical/biomechanics apps, so this is a standing lane.
