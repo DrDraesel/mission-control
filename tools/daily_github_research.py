@@ -293,8 +293,17 @@ TOPIC_QUERIES = [
     #     the caption tier is still the thinnest part of the pipeline.
     #   topic:social-media-management = 178 repos; head Easel 5,114* ABSENT,
     #     brightbean-studio 2,703* + trypost 1,617* ledgered — the social-asset/scheduling lane.
-    ("subtitle-topic", "topic:subtitle"),
-    ("social-media-management-topic", "topic:social-media-management"),
+    # 12-06 rotation (per 12-05 plan): subtitle-topic (1 marginal, ffsubsync already the pick) and
+    # social-media-management-topic (7 of 9 raw-new at <=35 stars) PARKED. `topic:motion-graphics`
+    # (2,136 repos) measured today = 12/12 top already ledgered -> parked without spending a slot.
+    # Two measured TOPIC forms in:
+    #   topic:video-templates = 43 repos; the JSON-template→FFmpeg lane is never probed as a
+    #     category: heristop/leclap 36* MIT (created 12-05), ai-shot-library 36* Apache,
+    #     hyperframes-motion 10* MIT, code2video-templates 6* — one template, many videos.
+    #   topic:landing-page = 23,991 repos; head is the agent-design-skill tier and carries a
+    #     159,715* MIT ledger GAP (nextlevelbuilder/ui-ux-pro-max-skill) plus HugoBlox/kit 9,812*.
+    ("video-templates-topic", "topic:video-templates"),
+    ("landing-page-topic", "topic:landing-page"),
     # NEW `medical-imaging`: the segmentation sweep surfaced a whole clinical tier
     # (TotalSegmentator 3.2k*, MedSAM 4.4k*, 3D Slicer 2.7k*, ITK 1.7k*) that no query
     # names - and the user builds clinical/biomechanics apps, so this is a standing lane.
@@ -312,7 +321,7 @@ FRESH_QUERIES = [
     # 11-25: explainer-video parked (0 new on 2nd run) -> a plain "new + already
     # moving" window: repos created in the last month that already cleared 30 stars.
     # Catches the agent-video wave early without needing the right vocabulary.
-    ("fresh-month-movers", 'video created:>2026-10-29 stars:>30'),
+    ("fresh-month-movers", 'video created:>2026-11-05 stars:>30'),
     ("manim-ecology", 'manim stars:>50 pushed:>2026-09-01'),
 ]
 

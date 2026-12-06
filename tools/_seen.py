@@ -14,7 +14,7 @@ by_lower = {k.lower(): k for k in repos}
 
 SPAM = ("dictat", "dictatorship", "cirosantilli", "scaling-octo-guide", "this-analysis-terminated",
         "setup-guide", "win-guide", "workflow-guide", "shotcut-download", "pro-license",
-        "crack", "opusclip-business", "grabyo-studio", "windows-modern-media-player", "leaf7684", "kling-desktop", "davinci-resolve-studio", "video-suite-ko", "ltx-video-desktop-suite", "windows-video-downloader-gui", "windows-image-viewer", "ffmpeg-video-audio-converter", "catherineramirez19706", "umbradev315", "nocta1554", "quill400", "agnes-video-generator", "premiere-pro-video-editor", "power-director", "hitfilm-pro-release", "filmora-15-pro", "borisfx-environment", "vegas-pro-23-bebaron", "movavi-video-editor", "adobe-premiere-pro-for-windows-and-macos", "av1-video-encoder-gui", "krea-ai-pro", "ltx-director-id-lora-portable", "ltx-image-to-video-with-stg-fp8", "ltx-video-cuda-x64", "nebula4207", "perl564", "yogurttern", "martha90340", "nileshgroup1991")  # 11-22: paid-Kling installer impersonation wave
+        "crack", "opusclip-business", "grabyo-studio", "windows-modern-media-player", "leaf7684", "kling-desktop", "davinci-resolve-studio", "video-suite-ko", "ltx-video-desktop-suite", "windows-video-downloader-gui", "windows-image-viewer", "ffmpeg-video-audio-converter", "catherineramirez19706", "umbradev315", "nocta1554", "quill400", "agnes-video-generator", "premiere-pro-video-editor", "power-director", "hitfilm-pro-release", "filmora-15-pro", "borisfx-environment", "vegas-pro-23-bebaron", "movavi-video-editor", "adobe-premiere-pro-for-windows-and-macos", "av1-video-encoder-gui", "krea-ai-pro", "ltx-director-id-lora-portable", "ltx-image-to-video-with-stg-fp8", "ltx-video-cuda-x64", "nebula4207", "perl564", "yogurttern", "martha90340", "nileshgroup1991", "bitpatchsouth07", "wondershare-virbo", "wondershare-filmora-installer")  # 11-22: paid-Kling installer impersonation wave
 new_names = []
 raw_files = [Path(a) for a in sys.argv[1:]] if len(sys.argv) > 1 else [D / f"{today}-github.json"]
 for raw_file in raw_files:
@@ -37,6 +37,8 @@ for raw_file in raw_files:
 
 # web-verified repos found outside the API sweep (add manually when needed)
 EXTRA = {
+    # 2026-12-06 web-lane find (trendshift), never surfaced by any sweep query; MEASURED on box today
+    "wrong-nebula/forma": 10753,  # 10,753* GPL-3.0, Rust, created 2026-12-02 pushed 12-06: pure-Rust headless 3D B-rep modeler (Forma-Pipe DSL) - CLI + MCP (4 tools) + WASM; exports glb/obj/stl/3mf/step/blend, zero-GPU quad renderer + 3-view SVG blueprints; npm forma-3d 0.4.5 was measured here (flange 676 F watertight in 32 ms; plaque text3d legible). Windows = npm/WASM only (v0.4.5 ships Linux musl assets).
     # 2026-12-05 topic-survey finds (top-12 of topic:threejs + topic:blender-addon, API-verified today)
     "ahujasid/mcp-for-blender": 37361,  # 37,361* GPL-3.0, Python, created 2025-03-07 pushed 2026-12-04: community MCP plugin that lets any LLM drive an open Blender session (create/modify scenes, materials, render). Head of topic:blender-addon (2,675 repos) and NEVER ledgered - the biggest single gap of the 3D lane. Needs Blender installed.
     "pmndrs/react-three-fiber": 34162,  # 34,162* MIT, TypeScript, created 2019-02-25 pushed 12-04, v9.8.2: React renderer for three.js - the substrate for every 3D product page/WebGL social asset built in React. Famous gap: the component-level siblings (react-postprocessing, drei) were ledgered while the renderer itself was not.
