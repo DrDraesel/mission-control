@@ -104,7 +104,7 @@ TOPIC_QUERIES = [
     ("social-publishing", "social media publishing"),
     ("capcut-alt", "capcut alternative"),
     # 10-30 rotation: 7 mapped/mined probes out -> star-floored category NAMES + tail bands in
-    ("lottie-motion", "lottie stars:>500"),
+    # (lottie star probe retired 12-07 — mined 11-27, lottie-converter measured)
     ("blender-addons", "blender addon stars:>300"),
     ("mocap", "motion capture stars:>500"),
     ("music-generation", "music generation stars:>500"),
@@ -266,7 +266,19 @@ TOPIC_QUERIES = [
     #     (75,414 repos; d3/d3 114,064* = a famous gap never ledgered)
     #   topic:instagram-reels = the reels-generator category (731 repos; MoneyPrinterTurbo
     #     ledgered, tail = short-video-maker/claude-video-effects/yt-short-clipper)
-    ("whiteboard-animation-topic", "topic:whiteboard-animation"),
+    # 12-07 rotation: whiteboard-animation-topic (mined 12-01/12-02, left in by accident) and
+    # lottie-motion (mined 11-27 with lottie-converter) PARKED. Two direct-mandate TOPIC forms
+    # probed live today (search API, top-12 read):
+    #   topic:video-translation = 176 repos; the localization/dubbing half of the faceless pipeline.
+    #     VideoLingo 19.5k*, OpenCreator (ex-KrillinAI) 14.9k*, YouDub-Desktop 5.9k* ledgered;
+    #     NEW tail = Chenyme-AAVT 3,141* MIT, violin 1,093* MIT, video-watermark-remover 712*
+    #     Apache (hard-sub/watermark removal for short-drama export), asmr-dubber 339* MIT.
+    #   topic:talking-head = 335 repos; the digital-human/portrait-animation lane. SadTalker,
+    #     LiveTalking, AudioGPT, CyberVerse, video-talkcraft ledgered; NEW = echomimic_v2 4,693*
+    #     Apache, echomimic 4,341* Apache, PersonaLive 4,306* Apache, Thin-Plate-Spline 3,608*
+    #     MIT, dreamtalk 1,788* MIT. Cross-checks the "digital human avatar" phrase probe.
+    ("video-translation-topic", "topic:video-translation"),
+    ("talking-head-topic", "topic:talking-head"),
     # 12-02 rotation (per 12-01 plan): data-visualization-topic (d3+echarts paid, rest BI)
     # and instagram-reels-topic (5 new / 2 usable, both niche) PARKED after their debuts;
     # whiteboard-animation kept one final run (only top-12 was read on 12-01).
