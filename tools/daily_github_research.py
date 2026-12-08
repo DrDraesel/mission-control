@@ -277,8 +277,20 @@ TOPIC_QUERIES = [
     #     LiveTalking, AudioGPT, CyberVerse, video-talkcraft ledgered; NEW = echomimic_v2 4,693*
     #     Apache, echomimic 4,341* Apache, PersonaLive 4,306* Apache, Thin-Plate-Spline 3,608*
     #     MIT, dreamtalk 1,788* MIT. Cross-checks the "digital human avatar" phrase probe.
-    ("video-translation-topic", "topic:video-translation"),
-    ("talking-head-topic", "topic:talking-head"),
+    # 12-08 rotation: video-translation-topic (mined 12-07: violin/asmr-dubber/watermark-remover) and
+    # talking-head-topic (mined 12-07: echomimic pair/PersonaLive) PARKED. Two measured TOPIC forms in,
+    # both direct-mandate lanes with rich tails:
+    #   topic:reels = 1,373 repos; head openshorts 10.4k* + AI-Youtube-Shorts-Generator 6.7k*,
+    #     NEW tail = herk-edit-kit 3,446*, claude-animation-skills 2,241* MIT, ghost-editor 1,203* MIT,
+    #     short-video-maker 1,538*, instagram-skills 1,013* — the talking-head→reel agent lane.
+    #   topic:short-video = 726 repos; head MoneyPrinterTurbo 148k*, rea-video 17k*,
+    #     NEW = ArcReel 7,305* AGPL, printfilm 7,081* MIT, FFCreator 3,164* MIT, LocalMiniDrama 2,630*,
+    #     clipforge 1,600* AGPL, ai-shortVideo-pipeline 907* MIT.
+    # Parked unprobed after measurement: topic:3d-web (204 repos = portfolios, no tools),
+    # topic:carousel (2,035 repos = UI sliders, the compositor→Wayland collision again).
+    # topic:video-upscaling (152 repos; hollowaykeanho/Upscaler 500* BSD CLI, FrameShift 109*) — queue next.
+    ("reels-topic", "topic:reels"),
+    ("short-video-topic", "topic:short-video"),
     # 12-02 rotation (per 12-01 plan): data-visualization-topic (d3+echarts paid, rest BI)
     # and instagram-reels-topic (5 new / 2 usable, both niche) PARKED after their debuts;
     # whiteboard-animation kept one final run (only top-12 was read on 12-01).
