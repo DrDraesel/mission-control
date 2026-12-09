@@ -289,8 +289,13 @@ TOPIC_QUERIES = [
     # Parked unprobed after measurement: topic:3d-web (204 repos = portfolios, no tools),
     # topic:carousel (2,035 repos = UI sliders, the compositor→Wayland collision again).
     # topic:video-upscaling (152 repos; hollowaykeanho/Upscaler 500* BSD CLI, FrameShift 109*) — queue next.
-    ("reels-topic", "topic:reels"),
-    ("short-video-topic", "topic:short-video"),
+    # 12-09 rotation: reels-topic (0 usable new) and short-video-topic (1 backfill) PARKED.
+    # Three TOPIC forms in: video-upscaling (152 repos — the 4K delivery step), product-video
+    # (head 22.4k* per 11-24 plan — ad/promo video lane) and kinetic-typography (the typography
+    # mandate as a topic, never probed; the phrase query only finds libs).
+    ("video-upscaling-topic", "topic:video-upscaling"),
+    ("product-video-topic", "topic:product-video"),
+    ("kinetic-typography-topic", "topic:kinetic-typography"),
     # 12-02 rotation (per 12-01 plan): data-visualization-topic (d3+echarts paid, rest BI)
     # and instagram-reels-topic (5 new / 2 usable, both niche) PARKED after their debuts;
     # whiteboard-animation kept one final run (only top-12 was read on 12-01).
