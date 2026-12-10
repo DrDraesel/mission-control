@@ -11,37 +11,44 @@ today = date.today().isoformat()
 HEADERS = {"User-Agent": "mission-control-research/1.0", "Accept": "application/vnd.github+json"}
 
 REPOS = [
-    # --- 12-02 topic:image-to-video debut (famous gaps) ---
-    "Tencent-Hunyuan/HunyuanVideo-1.5",
-    "Robbyant/lingbot-world",
-    "Robbyant/lingbot-world-v2",
-    "Lightricks/ComfyUI-LTXVideo",
-    "Doubiiu/DynamiCrafter",
-    # --- 12-02 fresh-month-movers ---
-    "nihui/h3-ncnn-vulkan",
-    "Forward-Future/scarlet",
-    "Leonxlnx/cook",
-    # --- 12-02 topic:og-image debut ---
-    "microlinkhq/cards",
-    "posts-design/mcp",
-    "svycal/og-image",
-    "ogify/ogify",
-    # --- video-gen route context ---
-    "deepbeepmeep/WanGP",
-    "Lightricks/LTX-Video",
-    "Lightricks/LTX-2",
+    # --- 12-10 web-lane wave (created 12-09) ---
+    "Misakago/langcore-live2d-studio",
+    "haskaomni/koma-rig",
+    "maobao-ai/banana3-25d-parallax",
+    "egoist/motionscript",
+    # --- 12-10 sweep finds ---
+    "finnmckenty/NTSCRT",
+    "gkurt/tegaki",
+    "sczhou/ProPainter",
+    "lixiaowen-xw/DiffuEraser",
+    "zllrunning/video-object-removal",
+    "HypoX64/DeepMosaics",
+    "researchmm/STTN",
+    "hitachinsk/FGT",
+    "TencentARC/VideoPainter",
+    "MCG-NKU/E2FGVI",
+    "dyne/frei0r",
+    "fand/vfx-js",
+    "oubenruing/svg-text-animate",
+    "Akascape/Datamosher-Pro",
+    "XiaoyeCodes/code-animation-prompts",
+    "zahT3/china",
     # --- momentum refresh ---
     "heygen-com/hyperframes",
     "OpenMontageInc/OpenMontage",
     "nexu-io/openmotion",
     "zhouxiaoka/autoclip",
     "jub0t/Concat",
+    "b-editor/beutl",
     "KyaniteLabs/kinocut",
     "academa-labs/manimgx",
-    "digitalsamba/agent-video-toolkit",
-    "ACE-Music/ACE-Step-1.5",
     "Vincentwei1021/video-shotcraft",
     "iamajmeena/neonclipping",
+    "ACE-Music/ACE-Step-1.5",
+    "deepbeepmeep/WanGP",
+    "Lightricks/LTX-Video",
+    "Lightricks/LTX-2",
+    "Comfy-Org/ComfyUI",
 ]
 
 meta = {}

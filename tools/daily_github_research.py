@@ -289,13 +289,20 @@ TOPIC_QUERIES = [
     # Parked unprobed after measurement: topic:3d-web (204 repos = portfolios, no tools),
     # topic:carousel (2,035 repos = UI sliders, the compositor→Wayland collision again).
     # topic:video-upscaling (152 repos; hollowaykeanho/Upscaler 500* BSD CLI, FrameShift 109*) — queue next.
-    # 12-09 rotation: reels-topic (0 usable new) and short-video-topic (1 backfill) PARKED.
-    # Three TOPIC forms in: video-upscaling (152 repos — the 4K delivery step), product-video
-    # (head 22.4k* per 11-24 plan — ad/promo video lane) and kinetic-typography (the typography
-    # mandate as a topic, never probed; the phrase query only finds libs).
-    ("video-upscaling-topic", "topic:video-upscaling"),
-    ("product-video-topic", "topic:product-video"),
-    ("kinetic-typography-topic", "topic:kinetic-typography"),
+    # 12-10 rotation (per 12-09 plan + live probes today): video-upscaling-topic (mined 12-09:
+    # Steppe/local-upscale only), product-video-topic (0 new), kinetic-typography-topic (1 dormant),
+    # video-templates-topic (0 new 2nd run) and landing-page-topic (0 new) all PARKED.
+    # Three live-probed TOPIC forms in, all ledger-checked first:
+    #   topic:video-inpainting = 78 repos; object/watermark removal — a real delivery step never
+    #     probed as a category. Head: ProPainter 7,151* (licence TBD), video-object-removal 2,707*
+    #     MIT, DeepMosaics 2,686* GPL, E2FGVI 1,171* — ALL ABSENT from the ledger.
+    #   topic:video-effects = 333 repos; the effect-pack lane (libopenshot ledgered, vfx-js 1,212*
+    #     MIT, NTSCRT 886* MIT VHS/CRT/glitch, frei0r 597* GPL-2.0 FFmpeg plugin collection ABSENT).
+    #   topic:text-animation = 281 repos; typography animation as a category (tegaki 3,456* MIT
+    #     handwriting animation ABSENT; typeit/typewriter libs ledgered).
+    ("video-inpainting-topic", "topic:video-inpainting"),
+    ("video-effects-topic", "topic:video-effects"),
+    ("text-animation-topic", "topic:text-animation"),
     # 12-02 rotation (per 12-01 plan): data-visualization-topic (d3+echarts paid, rest BI)
     # and instagram-reels-topic (5 new / 2 usable, both niche) PARKED after their debuts;
     # whiteboard-animation kept one final run (only top-12 was read on 12-01).
@@ -331,8 +338,8 @@ TOPIC_QUERIES = [
     #     hyperframes-motion 10* MIT, code2video-templates 6* — one template, many videos.
     #   topic:landing-page = 23,991 repos; head is the agent-design-skill tier and carries a
     #     159,715* MIT ledger GAP (nextlevelbuilder/ui-ux-pro-max-skill) plus HugoBlox/kit 9,812*.
-    ("video-templates-topic", "topic:video-templates"),
-    ("landing-page-topic", "topic:landing-page"),
+    # 12-10: video-templates-topic (0 new 2nd run) and landing-page-topic (0 new; head = agent
+    # design skills, all ledgered) PARKED per the 12-09 report.
     # NEW `medical-imaging`: the segmentation sweep surfaced a whole clinical tier
     # (TotalSegmentator 3.2k*, MedSAM 4.4k*, 3D Slicer 2.7k*, ITK 1.7k*) that no query
     # names - and the user builds clinical/biomechanics apps, so this is a standing lane.
