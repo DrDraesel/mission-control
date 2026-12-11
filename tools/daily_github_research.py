@@ -300,9 +300,24 @@ TOPIC_QUERIES = [
     #     MIT, NTSCRT 886* MIT VHS/CRT/glitch, frei0r 597* GPL-2.0 FFmpeg plugin collection ABSENT).
     #   topic:text-animation = 281 repos; typography animation as a category (tegaki 3,456* MIT
     #     handwriting animation ABSENT; typeit/typewriter libs ledgered).
-    ("video-inpainting-topic", "topic:video-inpainting"),
-    ("video-effects-topic", "topic:video-effects"),
-    ("text-animation-topic", "topic:text-animation"),
+    # 12-11 rotation (per 12-10 plan + live probes today): video-inpainting-topic (mined 12-10:
+    # ProPainter NC trap, DeepMosaics the pick), video-effects-topic (mined: NTSCRT/vfx-js/frei0r)
+    # and text-animation-topic (mined: tegaki/svg-text-animate) all PARKED. topic:virtual-production
+    # was probed live today = 83 repos but the tail is Unreal/NDI/Deadline plugins (no clean new
+    # tool) -> never added. Three live-probed TOPIC forms in, all ledger-checked first:
+    #   topic:2d-animation = 310 repos; the 2D character/stick-figure lane (mesh-avatar-studio 2,688*
+    #     ledgered; NEW tail = StykAnimate-App 1,651* GPL Win/Linux Pivot-compatible, spine-animation-ai
+    #     893*, rigby2d 522* Apache, creator-generalist 424* MIT, PuppetLoom 265* AGPL).
+    #   topic:infographic = 558 repos; article→infographic/long-image renderers (huashu-design +
+    #     article2media ledgered; ABSENT = antvis/Infographic 7,249* MIT render framework,
+    #     live-panel-skill 886*, ip-diagram-creator 272*, reimagine-it 219*, skillstead 86*).
+    #   topic:super-resolution = 2,067 repos; the 4K delivery/restoration lane (Real-ESRGAN, waifu2x,
+    #     Anime4K, Waifu2x-Extension-GUI, mmagic, inpaint-web ledgered; ABSENT = TencentARC/GFPGAN 37.7k*,
+    #     sczhou/CodeFormer 18.3k*, Blinue/Magpie 16.8k*, XPixelGroup/BasicSR 8.4k*, PaddleGAN 8.0k*,
+    #     Final2x 7.4k* — Topaz-replacement gaps never surfaced by the retired 'image upscaling' phrase).
+    ("2d-animation-topic", "topic:2d-animation"),
+    ("infographic-topic", "topic:infographic"),
+    ("super-resolution-topic", "topic:super-resolution"),
     # 12-02 rotation (per 12-01 plan): data-visualization-topic (d3+echarts paid, rest BI)
     # and instagram-reels-topic (5 new / 2 usable, both niche) PARKED after their debuts;
     # whiteboard-animation kept one final run (only top-12 was read on 12-01).
