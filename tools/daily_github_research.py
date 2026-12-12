@@ -315,9 +315,22 @@ TOPIC_QUERIES = [
     #     Anime4K, Waifu2x-Extension-GUI, mmagic, inpaint-web ledgered; ABSENT = TencentARC/GFPGAN 37.7k*,
     #     sczhou/CodeFormer 18.3k*, Blinue/Magpie 16.8k*, XPixelGroup/BasicSR 8.4k*, PaddleGAN 8.0k*,
     #     Final2x 7.4k* — Topaz-replacement gaps never surfaced by the retired 'image upscaling' phrase).
-    ("2d-animation-topic", "topic:2d-animation"),
-    ("infographic-topic", "topic:infographic"),
-    ("super-resolution-topic", "topic:super-resolution"),
+    # 12-12 rotation (per 12-11 plan + live probes today): 2d-animation-topic, infographic-topic
+    # and super-resolution-topic all PARKED after their 12-11 debuts (each mined in one pass:
+    # StykAnimate/rigby2d, antvis Infographic/live-panel-skill, GFPGAN/BasicSR/Final2x).
+    # Live-probed candidates today:
+    #   topic:lyric-video = 128 repos; typography-led music videos (opus-video-skills 636* and
+    #     vocaloid-style-mv-pipeline 343* ledgered; ABSENT = Nyankomintsu/world-execute-me 642* MIT,
+    #     wish-motion/skills 243* MIT, enraidev/lyricsenrai 84* MIT created 12-02, phrasync 12*,
+    #     versecut 11* MIT, dynamic-captions 10*, ahkamboh/agent-caption 43* MIT).
+    #   topic:music-visualizer = 977 repos; audio-reactive motion graphics (projectM + astrofox
+    #     ledgered; ABSENT = jberg/butterchurn 2,014* MIT WebGL Milkdrop, MilkDrop3 1,586*,
+    #     audio-reactive tail; off-mandate LED-strip head must be read past).
+    #   topic:audiogram = 41 repos but the head is AUDIOMETRY (hearing tests, Android hearing-aid
+    #     apps) — name collision, only podcast-audiogram-generator 5* + rubato 2* usable -> never added.
+    #   topic:social-media-assets = 5 repos (personal asset buckets) and topic:podcast-clip = 0 -> dead.
+    ("lyric-video-topic", "topic:lyric-video"),
+    ("music-visualizer-topic", "topic:music-visualizer"),
     # 12-02 rotation (per 12-01 plan): data-visualization-topic (d3+echarts paid, rest BI)
     # and instagram-reels-topic (5 new / 2 usable, both niche) PARKED after their debuts;
     # whiteboard-animation kept one final run (only top-12 was read on 12-01).
